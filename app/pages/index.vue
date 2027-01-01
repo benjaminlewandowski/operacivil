@@ -1,7 +1,19 @@
 <script setup>
 import { getRandomQuote } from "../assets/data/getRandomQuote";
 
-const randomQuote = ref(getRandomQuote());
+// useState hands the server's pick to the browser, so both render the same quote.
+const randomQuote = useState("home-quote", getRandomQuote);
+
+// Pick a new quote on every later visit, but not while hydrating the first one.
+if (import.meta.client && !useNuxtApp().isHydrating) {
+	randomQuote.value = getRandomQuote();
+}
+
+useSeoMeta({
+	description:
+		"Opera Civil ist tätig für die Information der Öffentlichkeit, die strategische Darstellung sowie Stakeholderkommunikation.",
+	title: "Opera Civil – Wert schaffen mit Dialog und Einsatz",
+});
 </script>
 
 <template>
