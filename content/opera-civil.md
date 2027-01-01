@@ -69,8 +69,6 @@ Wie lässt sich die Lebensqualität in Frankfurt verbessern? Wer bringt Bürger 
 \#\_Neue Adresse und frische Angebote im Kleingedruckten ;-)
 2022 Im Wandel der Zeit
 
-[PDF downloaden](https://opera-civil.de/site/media/pdf/Flyer_Vorschau_einzel.pdf)
-
 **Adresse gilt nicht mehr – suchen wieder einen Ort zum Arbeiten und Wandel planen**
 
 \#\_Suchen Räume für Bürogemeinschaft für Wandelprojekte
@@ -79,7 +77,6 @@ Wie lässt sich die Lebensqualität in Frankfurt verbessern? Wer bringt Bürger 
 Foto von der Flaneurin Frau Eckstein - Danke dafür
 
 Bezahlbare (mind.) +/- 50 qm in Bornheim, Innenstadt, Nordend oder Ostend gewünscht.
-[PDF downloaden](https://opera-civil.de/site/media/pdf/20-11-26_Suche_f_R%C3%A4ume_Version_Webseite_OC.pdf)
 
 Siehe auch Artikel in der FNP:
 [„Umwelt-Doppel sucht eine Bleibe“](https://www.fnp.de/frankfurt/umwelt-doppel-sucht-eine-bleibe-90261203.html)

@@ -28,7 +28,7 @@ title: _Zuvor...
 - InWent NRW gGmbH
 - Lalla Mira – Bio-Hotel - Restaurant - Hammam, Essaouira / Marokko
 - PhilosophieArena Rhein Main GbR
-- Print Pool – Ressoucenschonende Drucksachen
+- Print Pool – Ressourcenschonende Drucksachen
 - S·M·S Frankfurt / Events Incentives Adventures – Vodka Train
 - SWR / WDR Schulfernsehen
 - M. Refik Tekinalp / Artist

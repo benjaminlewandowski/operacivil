@@ -8,7 +8,7 @@ title: _Impressum | Datenschutz
 
 Die Website [www.opera-civil.de](http://www.opera-civil.de) ist ein Dienstleistungs- und Informationsangebot von Opera Civil, Feyza Morgül.
 
-## Angaben gemäß § 5 TMG
+## Angaben gemäß § 5 DDG
 
 Feyza Morgül / Opera Civil :br Gellertstraße 32 :br 60389 Frankfurt am Main :br Deutschland
 
@@ -33,16 +33,13 @@ Kein Titel / © Herbert Raschke // [www.pixelio.de](http://www.pixelio.de)
 /#\_Startseite at random:
 Leben am Klong, Thailand / © Klick // [www.piqs.de](http://www.piqs.de)
 
-EU-Streitschlichtung
+Verbraucherstreitbeilegung / Universalschlichtungsstelle
 
-Die Europäische Kommission stellt eine Plattform zur Online-Streitbeilegung (OS) bereit: <https://ec.europa.eu/consumers/odr>.
-Unsere E-Mail-Adresse finden Sie hier im Impressum.
-Verbraucherstreitbeilegung/Universalschlichtungsstelle
 Wir sind nicht bereit oder verpflichtet, an Streitbeilegungsverfahren vor einer Verbraucherschlichtungsstelle teilzunehmen.
 
 Haftung für Inhalte
 
-Als Diensteanbieter sind wir gemäß § 7 Abs.1 TMG für eigene Inhalte auf diesen Seiten nach den allgemeinen Gesetzen verantwortlich. Nach §§ 8 bis 10 TMG sind wir als Diensteanbieter jedoch nicht verpflichtet, übermittelte oder gespeicherte fremde Informationen zu überwachen oder nach Umständen zu forschen, die auf eine rechtswidrige Tätigkeit hinweisen.
+Als Diensteanbieter sind wir für eigene Inhalte auf diesen Seiten nach den allgemeinen Gesetzen verantwortlich. Nach Art. 4 bis 8 DSA (Digital Services Act) sind wir als Diensteanbieter jedoch nicht verpflichtet, übermittelte oder gespeicherte fremde Informationen zu überwachen oder nach Umständen zu forschen, die auf eine rechtswidrige Tätigkeit hinweisen.
 
 Verpflichtungen zur Entfernung oder Sperrung der Nutzung von Informationen nach den allgemeinen Gesetzen bleiben hiervon unberührt. Eine diesbezügliche Haftung ist jedoch erst ab dem Zeitpunkt der Kenntnis einer konkreten Rechtsverletzung möglich. Bei Bekanntwerden von entsprechenden Rechtsverletzungen werden wir diese Inhalte umgehend entfernen.
 Urheberrecht
