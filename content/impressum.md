@@ -89,8 +89,8 @@ Hinweis zur verantwortlichen Stelle
 
 Die verantwortliche Stelle für die Datenverarbeitung auf dieser Website ist:
 Feyza Morgül
-Löwengasse 18
-60385 Frankfurt am Main
+Gellertstraße 32
+60389 Frankfurt am Main
 Deutschland
 
 Telefon: +49 69 90 755 794
