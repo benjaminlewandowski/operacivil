@@ -1,5 +1,8 @@
 <script setup>
-let _randomImage = Math.floor(Math.random() * 7) + 1;
+const getRandomImage = () => Math.floor(Math.random() * 7) + 1;
+
+// useState hands the server's pick to the browser, so both render the same image.
+const randomImage = useState("background-image", getRandomImage);
 
 const loaded = ref(false);
 const shutterKey = ref(0);
@@ -9,7 +12,7 @@ onMounted(() => {
 });
 
 useRouter().afterEach(() => {
-	_randomImage = Math.floor(Math.random() * 7) + 1;
+	randomImage.value = getRandomImage();
 	loaded.value = false;
 	shutterKey.value += 1;
 
@@ -33,7 +36,7 @@ useRouter().afterEach(() => {
 			aria-hidden="true"
 			class="transition-opacity duration-2000 w-full h-screen object-cover z-0"
 			:class="[loaded ? 'opacity-10' : 'opacity-0']"
-			:src="`/images/bg${_randomImage}.jpg`"
+			:src="`/images/bg${randomImage}.jpg`"
 		/>
 	</picture>
 	<div

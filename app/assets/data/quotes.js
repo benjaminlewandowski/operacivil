@@ -36,7 +36,7 @@ export const quotes = [
       "The answers to our most general questions, to the degree they have answers, are to be found in the fine detail of lived life.",
   },
   {
-    author: "Mahatma Ghandi",
+    author: "Mahatma Gandhi",
     quote: "Be the change you want to see in the world.",
   },
   {

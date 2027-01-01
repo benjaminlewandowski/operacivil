@@ -27,7 +27,7 @@ Neben theoretischem Wissen sind Teilnehmende eingeladen, sich praktisches Know-h
 
 ## #\_Bürgerinnendialog Wie wollen wir den Mainkai nutzen und beschatten?“
 
-Artikel als Nachbericht im Journal
+[Artikel als Nachbericht im Journal](https://www.journal-frankfurt.de/journal_news/Politik-10/Frankfurt-Green-City-Mainkai-sperren-oder-nicht-sperren-das-ist-die-Frage-41604.html)
 
 Video
 
@@ -62,7 +62,7 @@ Moderation Symposium - 2
 
 „Wege zur Ernährungsdemokratie“ – unter diesem Motto kamen in Frankfurt vom 23. bis zum 25. November 2018 mehr als 150 Vertreter\*innen aus Deutschland, Österreich, der Schweiz, Luxemburg und den Niederlanden zusammen. Den zweitägigen Kongress hat Opera Civil mit Partnern moderiert.
 
-Ernährungsrat Frankfurt - Programm
+[Ernährungsrat Frankfurt - Programm](https://ernaehrungsrat-frankfurt.de/kongress/programm)
 
 Monika Krocke
 
@@ -70,7 +70,7 @@ Monika Krocke
 
 Gesprächsrunde mit 200 Frauen über nachhaltiges Handeln / Dezember 2017
 
-The Lovers - #19 Salon Mondaine
+[The Lovers - #19 Salon Mondaine](https://the-lovers.net/04-12-2017-salon-mondaine-19-conscious-living-nm57-frankfurt-a-m)
 
 Flyer
 

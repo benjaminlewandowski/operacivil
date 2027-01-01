@@ -10,7 +10,8 @@ const _sortedNavLinks = computed(() => {
 		.filter((link) => !(link.to === "/" && route.path === "/"));
 });
 
-const randomQuote = ref(getRandomQuote());
+// useState hands the server's pick to the browser, so both render the same quote.
+const randomQuote = useState("navigation-quote", getRandomQuote);
 
 watch(
 	() => route.path,

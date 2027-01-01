@@ -14,7 +14,7 @@ Setzen Sie erneuerbare Ressourcen und alternative Energien ein? Ist es Ihnen wic
 
 ## #\_Public Relations und Werte – Respekt!
 
-Opera Civil hat sich dem Code de Lisbone verpflichtet, einem Europäischen Kodex der Verhaltensgrundsätze in der Öffentlichkeitsarbeit, der Werte umfasst wie beispielsweise die Respektierung der UN-Menschenrechtserklärung, Aufrichtigkeit und moralische Integrität, Transparenz und wahrheitsgetreue Kommunikation. Unsere Arbeit folgt ferner den 1954 auf dem 2. Weltkongress der Internationalen Vereinigung von Journalisten fixierten Code de Bordeaux zu ethischen den Grundvoraussetzungen journalistischer Tätigkeit.
+Opera Civil hat sich dem Code de Lisbonne verpflichtet, einem Europäischen Kodex der Verhaltensgrundsätze in der Öffentlichkeitsarbeit, der Werte umfasst wie beispielsweise die Respektierung der UN-Menschenrechtserklärung, Aufrichtigkeit und moralische Integrität, Transparenz und wahrheitsgetreue Kommunikation. Unsere Arbeit folgt ferner den 1954 auf dem 2. Weltkongress der Internationalen Vereinigung von Journalisten fixierten Code de Bordeaux zu ethischen den Grundvoraussetzungen journalistischer Tätigkeit.
 
 # \_PR - Projektarbeiten
 
@@ -36,7 +36,7 @@ Broschüre, Klimaschutz durch Nachbarschaftsaktionen als PDF downloaden
 
 Nachbarschaftsprojekt Heddernheim mit Transition Town Frankfurt
 Artikel in der FNP:
-Repair-Café in Heddernheim: Zu schade für den Müll
+[Repair-Café in Heddernheim: Zu schade für den Müll](https://www.fnp.de/frankfurt/repair-cafe-frankfurt-heddernheim-schade-muell-13485916.html)
 
 Abschlussevent
 

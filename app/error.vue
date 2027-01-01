@@ -4,6 +4,8 @@ import type { NuxtError } from "#app";
 const _props = defineProps({
 	error: Object as () => NuxtError,
 });
+
+useSeoMeta({ title: "Fehler – Opera Civil" });
 </script>
 
 <template>
